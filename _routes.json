@@ -1,5 +1,5 @@
 {
   "version": 1,
-  "include": ["/api/nvidia/*"],
+  "include": ["/api/nvidia/*", "/api/check*"],
   "exclude": []
 }
